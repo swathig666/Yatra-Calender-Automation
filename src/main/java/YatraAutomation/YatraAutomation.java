@@ -134,7 +134,7 @@ public class YatraAutomation {
 	
 	public static void compareMonthPrices(String junelowestPrice,String julylowestPrice)
 	{
-		System.out.println("Inside compare"+junelowestPrice+julylowestPrice);
+		//System.out.println("Inside compare"+junelowestPrice+julylowestPrice);
 		int indexofjuneRS=junelowestPrice.indexOf("Rs");
 		int indexofjulyRS=julylowestPrice.indexOf("Rs");
 		String junerealPrice=junelowestPrice.substring(indexofjuneRS+2);
